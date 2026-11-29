@@ -2,7 +2,7 @@
 
 Web Programming (CS4032) Assignment 3, Next.js frontend
 
-**Group:** G23
+**Group:** G__
 **Topic:** 44, Pomodoro and to-do
 
 | Name | Roll No |
@@ -43,9 +43,9 @@ On the timer page there's a **Demo speed** switch. It makes 1 second count as 1 
 
 | Member | Pages | Components |
 |---|---|---|
-| Irum Fatima | `layout.tsx`, Home (`/`), About (`/about`), `not-found.tsx` | Navbar, Footer, Button, SectionHeading, StatCard, Badge |
+| Irum Fatima | `layout.tsx`, Home (`/`), About (`/about`), `not-found.tsx` | Navbar, Footer, Button, SectionHeading, StatCard, Badge, TimerRing, Toast |
 | Tooba | Rooms (`/rooms`), Room detail (`/rooms/[id]`), both `loading.tsx` files | RoomBrowser, RoomCard, SearchBar, EmptyState, StartRoomButton |
-| Asma | Timer (`/focus`), Tasks (`/tasks`), History (`/history`) | FocusProvider, FocusTimer, TimerRing, TaskForm, TaskList, SessionHistory, Toast |
+| Asma | Timer (`/focus`), Tasks (`/tasks`), History (`/history`) | FocusProvider, FocusTimer, TaskForm, TaskList, SessionHistory |
 
 Mock data: Tooba made `data/rooms.ts` (18 rooms), Asma made `data/tasks.ts` (starting tasks, sessions and quotes). Types are in `types/index.ts`.
 
@@ -57,4 +57,4 @@ Mock data: Tooba made `data/rooms.ts` (18 rooms), Asma made `data/tasks.ts` (sta
 
 ## AI tools used
 
-We used Claude while building this. It helped us set up components, make the mock data, draw the room paintings (with a small Python script in `scripts/`) and fix bugs we got stuck on. We all went through the code we're presenting and can explain it.
+We used Claude while building this. It helped us set up components, make the mock data, write the small Python script in `scripts/` that paints the room pictures and fix bugs we got stuck on. We all went through the code we're presenting and can explain it.

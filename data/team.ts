@@ -7,7 +7,7 @@ export const team: TeamMember[] = [
     rollNo: "24I-2105",
     role: "Layout & vibes",
     emoji: "🎨",
-    built: ["Root layout", "Navbar & Footer", "Home page", "About page", "404 page", "Button"],
+    built: ["Root layout", "Navbar & Footer", "Home page", "About page", "404 page", "Button", "TimerRing", "Toast"],
   },
   {
     name: "Tooba",
