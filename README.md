@@ -53,7 +53,7 @@ Mock data: Tooba made `data/rooms.ts` (18 rooms), Asma made `data/tasks.ts` (sta
 
 - GitHub: https://github.com/____/chai-break
 - Video: ____
-- Vercel: ____ (only if we do the bonus)
+- Vercel:https://chai-break-ashen.vercel.app/rooms
 
 ## AI tools used
 
